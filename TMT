@@ -1,0 +1,346 @@
+<meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title></title>
+<meta content="" name="description"><meta content="" name="keywords">
+<link href="images/favicon.png" rel="icon" />
+<link href="images/favicon.png" rel="apple-touch-icon" />
+<link href="https://www.blumenthalarts.org/assets/doc/bootstrap.min-cd1826581e.css" rel="stylesheet" />
+<link href="https://www.blumenthalarts.org/assets/doc/swiper-bundle.min-74ca6aae54.css" rel="stylesheet" />
+<link href="https://www.blumenthalarts.org/assets/doc/style-c82e81bd91.css" rel="stylesheet" />
+<header class="site-header" id="header">&nbsp;</header>
+
+<div class="site-content" id="main">
+<section class="magic-banner" id="magic-banner"><a href="https://tix.blumenthalarts.org/online/default.asp?doWork::WScontent::loadArticle=Load&amp;BOparam::WScontent::loadArticle::article_id=DB701C12-14DC-4943-B350-9576216FA3FA"><img alt="Banner Image" class="img-fluid" src="https://mcusercontent.com/6e0cf7b74e0451dc3fc24409b/_compresseds/7d435cf2-d009-2d71-dc71-7acde439879a.jpg" title="Banner Image" /></a></section>
+
+<section class="magic-mystery" id="magic-mystery">
+<video autoplay="" controls="" height="100%" loop="" muted="" playsinline="" width="100%"><source src="https://www.blumenthalarts.org/assets/video/blumenthal-arts-video-0b4f77f7d2.mp4" type="video/mp4" /></video>
+</section>
+
+<section class="magic-charlotte" id="magic-charlotte" style="background: url('https://www.blumenthalarts.org/assets/img/magic-charlotte-bg-a6f4b15a74.jpg');">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-12 col-lg-6"><img alt="Magic Charlotte" class="img-fluid" src="https://www.blumenthalarts.org/assets/img/magic-charlotte-113107c9d1.jpg" title="Magic Charlotte" /></div>
+
+<div class="col-12 col-lg-6">
+<div class="padding-left text-white">
+<h2 class="tmb-3">The Best Magic in Charlotte!</h2>
+
+<p class="big-text tmb-4"><strong>Located at Blume Studios</strong></p>
+
+<p class="tmb-5">Enter the private performance space of Dieter Roterburg, famed carnival owner and magician for one of <strong>the best magic shows in Charlotte&hellip;</strong> it&#39;s a night you&#39;ll never forget.</p>
+<a class="btn btn-theme" href="https://tix.blumenthalarts.org/online/default.asp?doWork::WScontent::loadArticle=Load&amp;BOparam::WScontent::loadArticle::article_id=DB701C12-14DC-4943-B350-9576216FA3FA">GET TICKETS</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="magic-cocktails" id="magic-cocktails" style="background: url('https://www.blumenthalarts.org/assets/img/magic-cocktails-bg-e4310fd554.jpg');">
+<div class="container">
+<div class="row">
+<div class="col-12 col-lg-6">
+<div class="overlay-box text-white">
+<h2 class="tmb-4">Immersive, Close-up Magic &amp; Cocktails</h2>
+
+<p class="tmb-5">Enjoy two hours of breathtaking magic brought to you up-close by the country&#39;s finest magicians, combined with live theatre and music, for <strong>an unforgettable evening of entertainment.</strong> Prepare to be astonished and left speechless.</p>
+<a class="btn btn-theme" href="https://tix.blumenthalarts.org/online/default.asp?doWork::WScontent::loadArticle=Load&amp;BOparam::WScontent::loadArticle::article_id=DB701C12-14DC-4943-B350-9576216FA3FA">GET TICKETS</a></div>
+</div>
+
+<div class="col-12 col-lg-6">&nbsp;</div>
+</div>
+</div>
+</section>
+
+<section class="magicians-table" id="magicians-table" style="background: url('https://www.blumenthalarts.org/assets/img/magicians-table-bg-592b4f603e.jpg');">
+<div class="container">
+<div class="row">
+<div class="col-12 col-lg-7">&nbsp;</div>
+
+<div class="col-12 col-lg-5">
+<div class="text-white">
+<h2 class="tmb-4">World-Class Magicians at your Table</h2>
+
+<p class="tmb-5">We have carefully curated the evening in order to give you the widest variety of close up magic available. Not only are our magicians some of the best in the world, they also bring personalities that you won&#39;t forget.</p>
+<a class="btn btn-theme" href="https://tix.blumenthalarts.org/online/default.asp?doWork::WScontent::loadArticle=Load&amp;BOparam::WScontent::loadArticle::article_id=DB701C12-14DC-4943-B350-9576216FA3FA">GET TICKETS</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="magic-belt" id="magic-belt" style="background: url('https://www.blumenthalarts.org/assets/img/magic-belt-bg-0ff29d65e3.jpg');">
+<div class="swiper magic-belt-swiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide">
+<h3>Immersive Magic</h3>
+</div>
+
+<div class="swiper-slide">
+<h3>Handcrafted Cocktails</h3>
+</div>
+
+<div class="swiper-slide">
+<h3>Live Music</h3>
+</div>
+
+<div class="swiper-slide">
+<h3>Immersive Magic</h3>
+</div>
+
+<div class="swiper-slide">
+<h3>Handcrafted Cocktails</h3>
+</div>
+
+<div class="swiper-slide">
+<h3>Live Music</h3>
+</div>
+</div>
+</div>
+</section>
+
+<section class="magic-bar" id="magic-bar">
+<div class="container-fluid p-0">
+<div class="row align-items-center section-bg right" style="background: url('https://www.blumenthalarts.org/assets/img/magic-bar-bg-c5db3c72ca.jpg');">
+<div class="col-12 col-lg-6 p-0"><img alt="Magic in the Bar" class="w-100 img-fluid" src="https://www.blumenthalarts.org/assets/img/magic-bar-5d9cb88e30.jpg" title="Magic in the Bar" /></div>
+
+<div class="col-12 col-lg-6 p-0">
+<div class="cc-box">
+<h2 class="tmb-4 text-black">Magic in the Bar</h2>
+
+<p class="tmb-5"><strong>Arrive an hour before the show to experience an enchanting array of immersive magic performances from our world-class magicians.</strong> This exclusive pre-show experience invites you to engage with skilled illusionists, as they create captivating moments right before your eyes. From breathtaking sleight of hand to mind-boggling illusions, each performance is designed to pull you into the world of magic and wonder. Whether you are a seasoned magic enthusiast or a curious newcomer, this intimate setting promises to leave you spellbound and craving more before the main event begins.</p>
+<a class="btn btn-theme" href="https://tix.blumenthalarts.org/online/default.asp?doWork::WScontent::loadArticle=Load&amp;BOparam::WScontent::loadArticle::article_id=DB701C12-14DC-4943-B350-9576216FA3FA">GET TICKETS</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="magic-table" id="magic-table">
+<div class="container-fluid p-0">
+<div class="row align-items-center section-bg left" style="background: url('https://www.blumenthalarts.org/assets/img/magic-table-bg-6e11fe653e.jpg');">
+<div class="col-12 col-lg-6 p-0 order-2 order-lg-1">
+<div class="cc-box text-white">
+<h2 class="tmb-4">Magic at your Table</h2>
+
+<p class="tmb-5"><strong>During the main proceedings, you will be visited by some of Dieter&#39;s closest friends, who are among the finest magicians in the world.</strong> Prepare to be captivated and astonished by an impressive display of sleight-of-hand, misdirection, and mind-reading at close range. You can expect to see at least four magicians at your table, each showcasing their own unique and distinctive style.</p>
+<a class="btn btn-theme" href="https://tix.blumenthalarts.org/online/default.asp?doWork::WScontent::loadArticle=Load&amp;BOparam::WScontent::loadArticle::article_id=DB701C12-14DC-4943-B350-9576216FA3FA">GET TICKETS</a></div>
+</div>
+
+<div class="col-12 col-lg-6 p-0 order-1 order-lg-2"><img alt="Magic at your Table" class="w-100 img-fluid" src="https://www.blumenthalarts.org/assets/img/magic-table-f16a14aa2f.jpg" title="Magic at your Table" /></div>
+</div>
+</div>
+</section>
+
+<section class="magic-stage" id="magic-stage">
+<div class="container-fluid p-0">
+<div class="row align-items-center section-bg right" style="background: url('https://www.blumenthalarts.org/assets/img/magic-stage-bg-230c8b9160.jpg');">
+<div class="col-12 col-lg-6 p-0"><img alt="Magic on Stage" class="w-100 img-fluid" src="https://www.blumenthalarts.org/assets/img/magic-stage-fdf220be86.jpg" title="Magic on Stage" /></div>
+
+<div class="col-12 col-lg-6 p-0">
+<div class="cc-box text-white">
+<h2 class="tmb-4">Magic on Stage</h2>
+
+<p class="tmb-5"><strong>Throughout the evening, Calliope, Dieter&#39;s devoted widow, will graciously host the heartfelt celebration of Dieter&#39;s remarkable life, sharing cherished memories and touching anecdotes of her late husband.</strong> Together with his closest friends and esteemed colleagues, she will present an array of remarkable mysteries and enchanting performances in tribute to Dieter&#39;s enduring legacy in the world of magic.</p>
+<a class="btn btn-theme" href="https://tix.blumenthalarts.org/online/default.asp?doWork::WScontent::loadArticle=Load&amp;BOparam::WScontent::loadArticle::article_id=DB701C12-14DC-4943-B350-9576216FA3FA">GET TICKETS</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="magic-groups" id="magic-groups">
+<div class="container-fluid p-0">
+<div class="row align-items-center section-bg left" style="background: url('https://www.blumenthalarts.org/assets/img/magic-groups-bg-3c0b15e748.jpg');">
+<div class="col-12 col-lg-6 p-0 order-2 order-lg-1">
+<div class="cc-box text-white">
+<h2 class="tmb-4">Groups</h2>
+
+<p class="tmb-5">We offer discounted tickets for group bookings of 12 or more, with a range of package options, including private hire. Let our dedicated group/events team work with you to plan an unforgettable evening of entertainment for your friends, family, corporate outing or team building experience!</p>
+<a class="btn btn-theme" href="https://carolfox.app.box.com/s/8rx8n257ej7pnibzf2qretxva45dhx86" target="_blank">Learn More</a><br />
+<br />
+<a class="btn btn-theme" href="https://carolfox.box.com/s/kcykhikarrsdlafcrt87vncsl6bcyg7g" target="_blank">HOLIDAY COMPANY PARTIES</a><br />
+<br />
+<a class="btn btn-theme" href="https://bit.ly/themagicianstableinquryform" target="_blank">Contact</a></div>
+</div>
+
+<div class="col-12 col-lg-6 p-0 order-1 order-lg-2"><img alt="Groups" class="w-100 img-fluid" src="https://www.blumenthalarts.org/assets/img/magic-groups-4d000bcf48.jpg" title="Groups" /></div>
+</div>
+</div>
+</section>
+
+<section class="magic-reviews" id="magic-reviews" style="background: url('https://carolfox.box.com/shared/static/9fwe79ge5oq45vofll0v8vz9zboiaggk.png');">
+<div class="container">
+<div class="row">
+<div class="col-12 text-center">
+<h2 class="tmb-3">The Reviews Are In</h2>
+</div>
+</div>
+<div class="row">
+<div class="col-12">
+<div class="swiper magic-reviews-swiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide"><img alt="Reviews 1" class="img-fluid" src="https://carolfox.box.com/shared/static/80vrv5mg16xbpyzjmnquyqqmygtn8jgi.png" title="Reviews 1"/></div>
+<div class="swiper-slide"><img alt="Reviews 2" class="img-fluid" src="https://carolfox.box.com/shared/static/lerskg12rzepc78sqtza1tmztdqy0h6z.png" title="Reviews 2"/></div>
+<div class="swiper-slide"><img alt="Reviews 3" class="img-fluid" src="https://carolfox.box.com/shared/static/mnigr6gaxl3wtp8vkxpzn2a7ptag74lb.png" title="Reviews 3"/></div>
+</div>
+
+<div class="swiper-pagination">&nbsp;</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="magic-faqs" id="magic-faqs" style="background: url('https://www.blumenthalarts.org/assets/img/faqs-bg-8951a2b06e.jpg');">
+<div class="container">
+<div class="row">
+<div class="col-12 text-center">
+<h2 class="tmb-4">FAQs</h2>
+</div>
+</div>
+
+<div class="row">
+<div class="col-12 col-lg-6 faq-left">
+<div class="accordion" id="accordionLeft">
+<div class="accordion-item">
+<h4 class="accordion-header"><button aria-controls="faq1" aria-expanded="true" class="accordion-button" data-bs-target="#faq1" data-bs-toggle="collapse" type="button">WHAT SHOULD I EXPECT AT THE MAGICIANS TABLE?</button></h4>
+
+<div class="accordion-collapse collapse show" data-bs-parent="#accordionLeft" id="faq1">
+<div class="accordion-body">
+<p>You&#39;ll be seated at one of 12 tables of 12 and treated to some of the best close-up magic the country has to offer at your table. Drinks will be served to your table and music will be played by our in-house musician throughout the evening. From the moment you enter you will be transported to the private warehouse and performance space of our dead carnival owner, Dieter Roterburg, and you&#39;ll take part in a story of love, loss and mystery. Expect a night like no other.</p>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h4 class="accordion-header"><button aria-controls="faq2" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#faq2" data-bs-toggle="collapse" type="button">IS THERE AN AGE REQUIREMENT OR DOOR POLICY?</button></h4>
+
+<div class="accordion-collapse collapse" data-bs-parent="#accordionLeft" id="faq2">
+<div class="accordion-body">
+<p>There is - you need to be 18 years old to buy a ticket and attend the show. The Magicians Table is designed for an adult audience. However, some of our Sunday Matinee performances can accommodate younger guests ages 13+; please contact us for more details.</p>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h4 class="accordion-header"><button aria-controls="faq3" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#faq3" data-bs-toggle="collapse" type="button">WHAT ARE THE TICKET TYPES?</button></h4>
+
+<div class="accordion-collapse collapse" data-bs-parent="#accordionLeft" id="faq3">
+<div class="accordion-body">
+<p>We have a range of ticket types that range from reserved tickets to VIP tickets to whole table bookings (Dieter&#39;s Table). Those offerings and benefits include:</p>
+VIP Ticket Includes:
+
+<ul>
+	<li>Welcome Bubbles</li>
+	<li>One Complimentary Handcrafted Cocktail</li>
+	<li>Priority Access to seating</li>
+	<li>In show VIP experience</li>
+</ul>
+Dieter&#39;s Table Buy Out Includes:
+
+<ul>
+	<li>Personal Dedicated Host</li>
+	<li>Two Bottles of Vintage Champagne</li>
+	<li>One Complimentary handcrafted cocktail per guest</li>
+	<li>Priority Access to seating</li>
+	<li>In show VIP experience</li>
+	<li>Post Show Dieter&#39;s Table exclusive experience with magician</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h4 class="accordion-header"><button aria-controls="faq4" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#faq4" data-bs-toggle="collapse" type="button">CAN YOU ACCOMMODATE GROUP BOOKINGS?</button></h4>
+
+<div class="accordion-collapse collapse" data-bs-parent="#accordionLeft" id="faq4">
+<div class="accordion-body">
+<p>Yes! Groups of 12+ can receive 15% off tickets. For group inquiries, please contact Rebecca Huang at RebeccaH@carolfoxassociates.com or 312-925-8388.</p>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h4 class="accordion-header"><button aria-controls="faq5" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#faq5" data-bs-toggle="collapse" type="button">WHAT SHOULD I WEAR?</button></h4>
+
+<div class="accordion-collapse collapse" data-bs-parent="#accordionLeft" id="faq5">
+<div class="accordion-body">
+<p>We would expect people to be dressed in stylish and smart attire and would encourage people to fit the aesthetic of our evening.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-12 col-lg-6 faq-right">
+<div class="accordion" id="accordionRight">
+<div class="accordion-item">
+<h4 class="accordion-header"><button aria-controls="faq6" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#faq6" data-bs-toggle="collapse" type="button">WHAT TIME SHOULD I ARRIVE?</button></h4>
+
+<div class="accordion-collapse collapse" data-bs-parent="#accordionRight" id="faq6">
+<div class="accordion-body">
+<p>You should aim to arrive around 45-60 minutes before your show start time. Doors will open an hour before the show, however, lines may begin to form before this time. Please have your tickets to hand and be ready for bag checks prior to entry. Late arrivals will be seated at a convenient point in the show. Arrive an hour before the show, have a drink in our bar and see some special pre-show entertainments.</p>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h4 class="accordion-header"><button aria-controls="faq7" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#faq7" data-bs-toggle="collapse" type="button">WHEN DOES THE SHOW FINISH?</button></h4>
+
+<div class="accordion-collapse collapse" data-bs-parent="#accordionRight" id="faq7">
+<div class="accordion-body">
+<p>Each performance runs for approximately 100 minutes from the show start time.</p>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h4 class="accordion-header"><button aria-controls="faq8" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#faq8" data-bs-toggle="collapse" type="button">WHERE IS THE EXPERIENCE?</button></h4>
+
+<div class="accordion-collapse collapse" data-bs-parent="#accordionRight" id="faq8">
+<div class="accordion-body">
+<p>The Magicians Table is located at Stage 2 at Blume Studios at 904 Post St, Charlotte, NC 28208.</p>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h4 class="accordion-header"><button aria-controls="faq9" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#faq9" data-bs-toggle="collapse" type="button">WHAT&#39;S THE SEATING LIKE?</button></h4>
+
+<div class="accordion-collapse collapse" data-bs-parent="#accordionRight" id="faq9">
+<div class="accordion-body">
+<p>Designed for intimacy and immersion, the show unfolds throughout the room; with guests seated at twelve semicircular tables &ndash; each accommodating 12 guests. A speakeasy reimagined; every seat offers a magical view of the performance ensuring a captivating experience from every angle.</p>
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h4 class="accordion-header"><button aria-controls="faq10" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#faq10" data-bs-toggle="collapse" type="button">CAN I TAKE PHOTOS OR VIDEOS DURING THE SHOW?</button></h4>
+
+<div class="accordion-collapse collapse" data-bs-parent="#accordionRight" id="faq10">
+<div class="accordion-body">
+<p>Yes of course, just not when the magician is at your table.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="magic-plan-visit" id="magic-plan-visit" style="background: url('https://www.blumenthalarts.org/assets/img/plan-visit-bg-f12e34b3fa.jpg');">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-12 col-lg-6"><img alt="Plan Visit" class="img-fluid" src="https://www.blumenthalarts.org/assets/img/plan-visit-88d9beae0c.png" title="Plan Visit" /></div>
+
+<div class="col-12 col-lg-6">
+<div class="text-center text-white">
+<h2 class="tmb-4">plan your visit</h2>
+
+<p class="vbig-text tmb-5"><strong>STAGE 2 AT BLUME STUDIOS<br />
+904 Post St, Charlotte, NC, 28208</strong></p>
+
+<p class="vbig-text tmb-5"><strong>OFFERING FREE PARKING!</strong></p>
+<a class="btn btn-theme" href="https://maps.app.goo.gl/Nsi68mhzhCbbJkmK7" target="_blank">Get Directions</a></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Bootstrap JS --><!-- Swiper JS --><!-- Initialize Swiper Sliders -->
